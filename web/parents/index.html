@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1E4FD8">
+    <title>MwanaSchool — Espace Parents</title>
+    <link rel="icon" href="../commun/img/logo.svg">
+    <link rel="stylesheet" href="../commun/css/base.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="page">
+        <!-- Panneau de présentation (grand écran) -->
+        <aside class="vitrine">
+            <a href="../" class="marque"><img src="../commun/img/logo.svg" alt=""> MwanaSchool</a>
+            <div class="vitrine-texte">
+                <h2>Suivez la scolarité de vos enfants, où que vous soyez.</h2>
+                <ul>
+                    <li><span>✓</span> Bulletins, moyenne et place dans la classe</li>
+                    <li><span>✓</span> Présences, retards et conduite au jour le jour</li>
+                    <li><span>✓</span> Frais versés à la banque, enregistrés par l'école et visibles aussitôt</li>
+                    <li><span>✓</span> Discussion directe avec le titulaire et la direction</li>
+                </ul>
+            </div>
+            <div class="vitrine-avis">
+                <p>« Je vois les notes de Grâce et de Daniel le jour même. Fini les bulletins perdus ! »</p>
+                <small>— Josée, maman de 3 enfants · Limete</small>
+            </div>
+        </aside>
+
+        <!-- Formulaires -->
+        <main class="zone-formulaire">
+            <div class="boite">
+                <div class="boite-entete">
+                    <img src="../commun/img/logo.svg" alt="" class="logo">
+                    <h1 id="titre">Bon retour !</h1>
+                    <p id="sous-titre">Connectez-vous pour suivre vos enfants.</p>
+                </div>
+
+                <div class="segments onglets" id="onglets">
+                    <button class="actif" data-vue="connexion">Connexion</button>
+                    <button data-vue="inscription">Créer un compte</button>
+                </div>
+
+                <!-- CONNEXION -->
+                <form id="form-connexion" class="vue" novalidate>
+                    <div class="segments mode" id="mode-connexion">
+                        <button type="button" class="actif" data-mode="email"></button>
+                        <button type="button" data-mode="telephone"></button>
+                    </div>
+                    <div class="champ">
+                        <label id="label-identifiant" for="identifiant">Adresse e-mail</label>
+                        <div class="champ-icone" id="boite-identifiant">
+                            <input id="identifiant" name="identifiant" type="email" autocomplete="username" placeholder="exemple@gmail.com" required>
+                        </div>
+                    </div>
+                    <div class="champ">
+                        <label for="mdp">Mot de passe</label>
+                        <div class="champ-icone" data-icone="cadenas">
+                            <input id="mdp" name="mot_de_passe" type="password" autocomplete="current-password" placeholder="Votre mot de passe" required>
+                            <button type="button" class="oeil" aria-label="Afficher le mot de passe"></button>
+                        </div>
+                    </div>
+                    <div class="ligne-options">
+                        <label class="case"><input type="checkbox" checked> Rester connecté</label>
+                        <a href="#oublie" id="lien-oublie">Mot de passe oublié ?</a>
+                    </div>
+                    <button class="btn btn-primaire btn-bloc" type="submit">Se connecter</button>
+                    <p class="note-demo">Compte de démonstration : <b>josee.mbuyi@gmail.com</b> ou <b>0810000001</b> · mot de passe <b>Parent@2026</b></p>
+                </form>
+
+                <!-- INSCRIPTION -->
+                <form id="form-inscription" class="vue cache" novalidate>
+                    <div class="ligne-2">
+                        <div class="champ"><label>Prénom</label><input name="prenom" placeholder="Josée" required></div>
+                        <div class="champ"><label>Nom</label><input name="nom" placeholder="Mbuyi" required></div>
+                    </div>
+                    <div class="champ">
+                        <label>Adresse e-mail</label>
+                        <div class="champ-icone" data-icone="mail"><input name="email" type="email" placeholder="exemple@gmail.com"></div>
+                    </div>
+                    <div class="champ">
+                        <label>Numéro de téléphone</label>
+                        <div class="champ-icone telephone-cd" data-icone="telephone">
+                            <span class="prefixe">+243</span>
+                            <input name="telephone" type="tel" inputmode="numeric" placeholder="81 000 0000">
+                        </div>
+                        <span class="aide">Au moins l'e-mail ou le téléphone. Le téléphone sert aussi aux SMS de secours.</span>
+                    </div>
+                    <div class="champ">
+                        <label>Mot de passe</label>
+                        <div class="champ-icone" data-icone="cadenas">
+                            <input name="mot_de_passe" id="mdp-inscription" type="password" autocomplete="new-password" placeholder="8 caractères minimum" required>
+                            <button type="button" class="oeil" aria-label="Afficher"></button>
+                        </div>
+                        <div class="force"><span></span><span></span><span></span><span></span></div>
+                        <span class="aide" id="aide-force">Lettres et chiffres, 8 caractères minimum.</span>
+                    </div>
+                    <div class="champ">
+                        <label>Confirmer le mot de passe</label>
+                        <div class="champ-icone" data-icone="cadenas">
+                            <input name="confirmation" type="password" autocomplete="new-password" placeholder="Retapez le mot de passe" required>
+                        </div>
+                    </div>
+                    <label class="case conditions"><input type="checkbox" name="conditions"> J'accepte que mes données servent uniquement au suivi scolaire de mes enfants.</label>
+                    <button class="btn btn-primaire btn-bloc" type="submit">Créer mon compte</button>
+                </form>
+
+                <!-- MOT DE PASSE OUBLIÉ -->
+                <div id="vue-oublie" class="vue cache">
+                    <div class="etapes"><span class="on">1</span><i></i><span>2</span><i></i><span>3</span></div>
+
+                    <form id="form-oublie-1" novalidate>
+                        <p class="explication">Entrez l'e-mail <b>ou</b> le numéro de téléphone de votre compte. Nous vous envoyons un code à 6 chiffres.</p>
+                        <div class="champ">
+                            <label>E-mail ou téléphone</label>
+                            <div class="champ-icone" data-icone="profil"><input name="identifiant" placeholder="exemple@gmail.com ou 0810000000" required></div>
+                        </div>
+                        <button class="btn btn-primaire btn-bloc" type="submit">Recevoir le code</button>
+                    </form>
+
+                    <form id="form-oublie-2" class="cache" novalidate>
+                        <p class="explication" id="explication-code">Saisissez le code reçu par e-mail ou SMS.</p>
+                        <div class="code-otp" id="code-otp">
+                            <input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric">
+                            <input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric">
+                        </div>
+                        <div class="champ">
+                            <label>Nouveau mot de passe</label>
+                            <div class="champ-icone" data-icone="cadenas">
+                                <input name="nouveau" type="password" autocomplete="new-password" placeholder="8 caractères minimum" required>
+                                <button type="button" class="oeil" aria-label="Afficher"></button>
+                            </div>
+                        </div>
+                        <div class="champ">
+                            <label>Confirmer</label>
+                            <div class="champ-icone" data-icone="cadenas"><input name="confirmation" type="password" placeholder="Retapez le mot de passe" required></div>
+                        </div>
+                        <button class="btn btn-primaire btn-bloc" type="submit">Changer le mot de passe</button>
+                        <button class="btn btn-leger btn-bloc renvoyer" type="button" id="renvoyer">Renvoyer le code</button>
+                    </form>
+
+                    <div id="oublie-3" class="cache succes-final">
+                        <div class="rond-succes"></div>
+                        <h3>Mot de passe modifié</h3>
+                        <p>Vous pouvez maintenant vous connecter avec votre nouveau mot de passe.</p>
+                        <button class="btn btn-primaire btn-bloc" id="retour-connexion-2">Se connecter</button>
+                    </div>
+
+                    <button class="lien-retour" id="retour-connexion" type="button">← Retour à la connexion</button>
+                </div>
+
+                <p class="securite"><span></span> Données protégées · visibles uniquement par vous et l'école</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../commun/js/donnees-demo.js"></script>
+    <script src="../commun/js/api.js"></script>
+    <script src="../commun/js/outils.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

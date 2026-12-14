@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1E4FD8">
+    <title>MwanaSchool — Mes enfants</title>
+    <link rel="icon" href="../../commun/img/logo.svg">
+    <link rel="stylesheet" href="../../commun/css/base.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ================= EN-TÊTE BLEU ================= -->
+    <header class="tete">
+        <div class="tete-interieur">
+            <div class="tete-barre">
+                <button class="rond" id="btn-menu" aria-label="Menu"></button>
+                <div class="tete-titre" id="tete-titre">MWANASCHOOL</div>
+                <div class="tete-actions">
+                    <button class="rond" id="btn-cloche" aria-label="Notifications"><span class="compteur cache" id="compteur"></span></button>
+                    <button class="rond" id="btn-quitter" aria-label="Se déconnecter"></button>
+                </div>
+            </div>
+
+            <!-- Boutons pour passer d'un enfant à l'autre -->
+            <div class="enfants" id="selecteur-enfants" role="tablist" aria-label="Choisir un enfant"></div>
+
+            <!-- Identité de l'enfant affiché -->
+            <div class="identite" id="identite"></div>
+        </div>
+    </header>
+
+    <!-- ================= ACCUEIL ================= -->
+    <main class="contenu" id="contenu">
+        <div class="colonne-principale">
+            <section class="carte etablissement" id="etablissement"></section>
+            <div id="alertes"></div>
+            <section class="tuiles" id="tuiles"></section>
+        </div>
+        <aside class="colonne-laterale" id="laterale"></aside>
+    </main>
+
+    <p class="signature">MwanaSchool · v1.0</p>
+
+    <!-- ================= PAGE (vue) ouverte depuis une tuile ================= -->
+    <section class="vue-fond cache" id="vue-fond">
+        <div class="vue" id="vue" role="dialog" aria-modal="true">
+            <div class="vue-entete">
+                <button class="rond clair" id="vue-retour" aria-label="Retour"></button>
+                <div>
+                    <h2 id="vue-titre">Titre</h2>
+                    <small id="vue-sous-titre"></small>
+                </div>
+                <div id="vue-action"></div>
+            </div>
+            <div class="vue-corps" id="vue-corps"></div>
+        </div>
+    </section>
+
+    <!-- ================= MENU LATÉRAL ================= -->
+    <div class="tiroir-fond cache" id="tiroir-fond">
+        <nav class="tiroir" id="tiroir"></nav>
+    </div>
+
+    <!-- ================= NAVIGATION DU BAS (mobile) ================= -->
+    <nav class="nav-bas" id="nav-bas">
+        <button data-route="" class="actif"><span data-i="accueil"></span>Accueil</button>
+        <button data-route="messages"><span data-i="message"></span>Messages<i class="point cache" id="point-messages"></i></button>
+        <button data-route="paiements"><span data-i="carte"></span>Paiements</button>
+        <button data-route="notifications"><span data-i="cloche"></span>Alertes<i class="point cache" id="point-alertes"></i></button>
+    </nav>
+
+    <script src="../../commun/js/donnees-demo.js"></script>
+    <script src="../../commun/js/api.js"></script>
+    <script src="../../commun/js/outils.js"></script>
+    <script src="../../commun/js/graphiques.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,549 @@
+/* =====================================================================
+   Page d'accueil MwanaSchool (web/index.css)
+   Même style que l'espace Parents : en-tête bleu arrondi, cartes blanches, tuiles.
+   ===================================================================== */
+
+body {
+    background: var(--fond);
+}
+
+.interieur {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ---------- 1. En-tête bleu ---------- */
+.tete {
+    padding-bottom: 110px;
+    color: #fff;
+    background:
+        radial-gradient(600px 260px at 90% -20%, rgba(96, 165, 250, .45), transparent 70%),
+        linear-gradient(165deg, #1E4FD8 0%, #1640B8 45%, #0B1F4B 100%);
+    border-radius: 0 0 40px 40px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+}
+
+.marque {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-family: var(--police-titre);
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.marque img {
+    width: 38px;
+}
+
+.liens {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lien-clair {
+    padding: 9px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .14);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.bouton-blanc {
+    padding: 9px 16px;
+    border-radius: 12px;
+    background: #fff;
+    color: var(--bleu);
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 30px 0 10px;
+}
+
+.pastille {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, .14);
+    font-size: 13px;
+    font-weight: 600;
+    color: #DBE5FF;
+}
+
+.hero h1 {
+    margin: 18px 0 14px;
+    color: #fff;
+    font-size: clamp(32px, 5vw, 52px);
+    letter-spacing: -.02em;
+}
+
+.hero-texte p {
+    max-width: 520px;
+    font-size: 17px;
+    color: #DBE5FF;
+}
+
+/* Aperçu de l'application */
+.apercu {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.telephone {
+    width: 290px;
+    margin-bottom: -150px;
+    overflow: hidden;
+    border: 8px solid #0A1535;
+    border-radius: 38px;
+    background: var(--fond);
+    color: var(--texte);
+    box-shadow: 0 40px 80px rgba(11, 31, 75, .45);
+}
+
+.tel-haut {
+    padding: 12px 14px 46px;
+    color: #fff;
+    background: linear-gradient(165deg, #1E4FD8, #0B1F4B);
+    border-radius: 0 0 24px 24px;
+}
+
+.tel-barre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    letter-spacing: .04em;
+}
+
+.tel-barre span {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .16);
+}
+
+.tel-puces {
+    display: flex;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.tel-puces i {
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, .14);
+    font-style: normal;
+    font-size: 11px;
+}
+
+.tel-puces .on {
+    background: #fff;
+    color: var(--bleu);
+    font-weight: 700;
+}
+
+.tel-identite {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tel-identite b {
+    display: block;
+    font-size: 13px;
+}
+
+.tel-identite small {
+    color: #BFD3FF;
+    font-size: 11px;
+}
+
+.tel-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 3px solid rgba(255, 255, 255, .8);
+    background: #EAF0FF;
+    color: #0EA5E9;
+    font: 800 20px var(--police-titre);
+}
+
+.tel-carte {
+    margin: -32px 12px 10px;
+    padding: 12px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: var(--ombre);
+    font-size: 11px;
+}
+
+.tel-carte small {
+    color: var(--texte-3);
+    font-weight: 700;
+}
+
+.tel-carte > b {
+    display: block;
+    margin: 2px 0 8px;
+    font-size: 13px;
+}
+
+.tel-stats {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px dashed var(--bordure);
+    text-align: center;
+}
+
+.tel-stats span {
+    display: flex;
+    flex-direction: column;
+    color: var(--texte-3);
+    font-size: 10px;
+}
+
+.tel-stats b {
+    color: var(--texte);
+    font-size: 13px;
+}
+
+.tel-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 12px 16px;
+}
+
+.tel-grille span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: var(--ombre);
+    font-size: 12px;
+    font-weight: 700;
+    color: #1A3A8F;
+}
+
+.tel-grille i {
+    width: 20px;
+    height: 20px;
+    border-radius: 7px;
+}
+
+.flottant {
+    position: absolute;
+    z-index: 2;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: #fff;
+    color: var(--texte);
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: var(--ombre-forte);
+    animation: flotte 4s ease-in-out infinite;
+}
+
+.f1 {
+    top: 46%;
+    left: -40px;
+    color: var(--vert);
+}
+
+.f2 {
+    bottom: -60px;
+    right: -10px;
+    animation-delay: 2s;
+}
+
+@keyframes flotte {
+    50% { transform: translateY(-10px); }
+}
+
+/* ---------- 2. Couleurs des icônes (comme les tuiles de l'application) ---------- */
+.c-bleu { background: #EAF0FF; color: #1E4FD8; }
+.c-violet { background: #F1EBFF; color: #7C3AED; }
+.c-vert { background: #E8F8EE; color: #16A34A; }
+.c-orange { background: #FEF1E2; color: #EA580C; }
+.c-rose { background: #FDEBF3; color: #DB2777; }
+.c-cyan { background: #E2F6FB; color: #0891B2; }
+.c-jaune { background: #FEF6DC; color: #CA8A04; }
+.c-marine { background: #E6EAF4; color: #0B1F4B; }
+
+.ic {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.ic svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* ---------- 3. Les deux espaces (cartes qui chevauchent l'en-tête) ---------- */
+.espaces {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: -70px;
+}
+
+.carte-espace {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+    border-radius: 24px;
+    background: #fff;
+    color: var(--texte);
+    box-shadow: 0 14px 40px rgba(11, 31, 75, .12);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.carte-espace:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 50px rgba(11, 31, 75, .18);
+}
+
+.espace-texte {
+    flex: 1;
+}
+
+.espace-texte small {
+    color: var(--texte-3);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .05em;
+}
+
+.espace-texte h2 {
+    margin: 2px 0 6px;
+    font-size: 21px;
+}
+
+.espace-texte p {
+    color: var(--texte-2);
+    font-size: 14.5px;
+}
+
+.puces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.puces span {
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: #F1F5F9;
+    color: var(--texte-2);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fleche {
+    align-self: center;
+    color: var(--bleu);
+}
+
+/* ---------- 4. Tuiles ---------- */
+.bloc {
+    margin-top: 56px;
+}
+
+.titre-bloc {
+    font-size: 26px;
+    text-align: center;
+}
+
+.sous-bloc {
+    margin: 6px 0 22px;
+    color: var(--texte-2);
+    text-align: center;
+}
+
+.tuiles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.tuile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: var(--ombre);
+}
+
+.tuile b {
+    display: block;
+    color: #1A3A8F;
+    font-size: 15.5px;
+}
+
+.tuile small {
+    display: block;
+    color: var(--texte-3);
+    font-size: 12.5px;
+}
+
+/* ---------- 5. Paiement à la banque ---------- */
+.paiement {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 28px;
+    align-items: center;
+    padding: 28px;
+    border-radius: 24px;
+}
+
+.paiement h2 {
+    margin: 10px 0 8px;
+    font-size: 24px;
+}
+
+.paiement-texte p {
+    color: var(--texte-2);
+}
+
+.etapes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.etapes li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 18px;
+    background: var(--fond);
+}
+
+.etapes .num {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    color: #CBD5E1;
+    font: 800 26px var(--police-titre);
+}
+
+.etapes b {
+    font-size: 15px;
+}
+
+.etapes small {
+    color: var(--texte-2);
+    font-size: 13px;
+}
+
+/* ---------- 6. Pied de page ---------- */
+.pied {
+    margin-top: 56px;
+    padding: 22px 0 30px;
+    border-top: 1px solid var(--bordure);
+    color: var(--texte-3);
+    font-size: 13.5px;
+}
+
+.pied .interieur {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.pied span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pied img {
+    width: 22px;
+}
+
+/* ---------- 7. Responsive ---------- */
+@media (max-width: 960px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .apercu {
+        display: none;
+    }
+
+    .tete {
+        padding-bottom: 100px;
+    }
+
+    .espaces,
+    .paiement {
+        grid-template-columns: 1fr;
+    }
+
+    .tuiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .lien-clair {
+        display: none;
+    }
+
+    .etapes {
+        grid-template-columns: 1fr;
+    }
+
+    .tuile {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .carte-espace {
+        padding: 18px;
+    }
+
+    .fleche {
+        display: none;
+    }
+}

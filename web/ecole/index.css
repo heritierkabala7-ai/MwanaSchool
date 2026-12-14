@@ -1,0 +1,202 @@
+/* Espace École — connexion du personnel (web/ecole/index.css) */
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(800px 400px at 0% 0%, rgba(59, 130, 246, .18), transparent 60%),
+        radial-gradient(700px 400px at 100% 100%, rgba(124, 58, 237, .14), transparent 60%),
+        #EEF2F9;
+}
+
+.page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.carte-connexion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 1000px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: var(--ombre-forte);
+}
+
+.colonne-form {
+    padding: 40px 44px;
+}
+
+.marque {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 34px;
+    color: var(--marine);
+    font-family: var(--police-titre);
+    font-weight: 800;
+    font-size: 19px;
+}
+
+.marque img {
+    width: 34px;
+}
+
+.marque span {
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--marine);
+    color: #fff;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+.sous {
+    margin: 6px 0 24px;
+    color: var(--texte-2);
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin: -4px 0 18px;
+    font-size: 14px;
+}
+
+.options a {
+    font-weight: 600;
+}
+
+.comptes-demo {
+    margin-top: 22px;
+    padding: 14px;
+    border-radius: 14px;
+    background: #F8FAFC;
+    border: 1px dashed var(--bordure);
+    font-size: 13px;
+    color: var(--texte-2);
+}
+
+.comptes-demo code {
+    padding: 1px 6px;
+    border-radius: 5px;
+    background: #E2E8F0;
+}
+
+.liste-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.liste-demo button {
+    padding: 6px 10px;
+    border: 1px solid var(--bordure);
+    border-radius: 99px;
+    background: #fff;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--bleu);
+    cursor: pointer;
+}
+
+.retour {
+    margin-top: 16px;
+    border: 0;
+    background: none;
+    color: var(--texte-2);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Visuel de droite */
+.colonne-visuel {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    color: #fff;
+    background:
+        radial-gradient(400px 260px at 100% 0%, rgba(139, 92, 246, .45), transparent 70%),
+        linear-gradient(160deg, #132B63, #0B1F4B);
+}
+
+.colonne-visuel h2 {
+    margin-top: 28px;
+    color: #fff;
+    font-size: 26px;
+}
+
+.colonne-visuel p {
+    margin-top: 10px;
+    color: #B8C5E8;
+}
+
+.mini-tableau {
+    padding: 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .07);
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+.mini-ligne {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.mini-ligne div {
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .08);
+}
+
+.mini-ligne small {
+    display: block;
+    color: #A5B4FC;
+    font-size: 12px;
+}
+
+.mini-ligne b {
+    font: 800 20px var(--police-titre);
+}
+
+.mini-barres {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 110px;
+    margin-top: 16px;
+}
+
+.mini-barres i {
+    flex: 1;
+    border-radius: 8px 8px 3px 3px;
+    background: linear-gradient(180deg, #60A5FA, #1E4FD8);
+}
+
+@media (max-width: 860px) {
+    .carte-connexion {
+        grid-template-columns: 1fr;
+    }
+
+    .colonne-visuel {
+        display: none;
+    }
+
+    .colonne-form {
+        padding: 30px 22px;
+    }
+
+    .page {
+        padding: 12px;
+    }
+}

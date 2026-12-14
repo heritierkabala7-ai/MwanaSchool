@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1E4FD8">
+    <title>MwanaSchool — L'école et les parents, enfin reliés</title>
+    <link rel="icon" href="commun/img/logo.svg">
+    <link rel="stylesheet" href="commun/css/base.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ================= EN-TÊTE BLEU (même style que l'espace Parents) ================= -->
+    <header class="tete">
+        <div class="interieur">
+            <nav class="navigation">
+                <a href="./" class="marque"><img src="commun/img/logo.svg" alt=""> MwanaSchool</a>
+                <div class="liens">
+                    <a href="parents/" class="lien-clair">Espace Parents</a>
+                    <a href="ecole/" class="bouton-blanc">Espace École</a>
+                </div>
+            </nav>
+
+            <div class="hero">
+                <div class="hero-texte">
+                    <span class="pastille">Bulletins · Conduite · Présences · Frais scolaires</span>
+                    <h1>L'école et les parents, enfin reliés.</h1>
+                    <p>Suivez en temps réel les résultats, les présences et les frais scolaires de chacun de vos enfants, depuis un seul compte. L'école gère tout depuis son tableau de bord.</p>
+                </div>
+
+                <!-- Aperçu de l'application (reprend l'espace Parents) -->
+                <div class="apercu" aria-hidden="true">
+                    <div class="telephone">
+                        <div class="tel-haut">
+                            <div class="tel-barre"><span></span><b>LES BÂTISSEURS</b><span></span></div>
+                            <div class="tel-puces"><i class="on">Grâce</i><i>Daniel</i><i>Ruth</i></div>
+                            <div class="tel-identite"><div class="tel-avatar">G</div><div><b>MBUYI KABEDI Grâce</b><small>6e primaire A • 2026-2027</small></div></div>
+                        </div>
+                        <div class="tel-carte">
+                            <small>VOTRE ÉTABLISSEMENT</small>
+                            <b>C.S. LES BÂTISSEURS</b>
+                            <div class="tel-stats"><span><b>70,2 %</b>Moyenne</span><span><b>7/12</b>Place</span><span><b class="vert">✓</b>Compte actif</span></div>
+                        </div>
+                        <div class="tel-grille">
+                            <span><i class="c-bleu"></i>Bulletin</span><span><i class="c-violet"></i>Moyenne</span>
+                            <span><i class="c-vert"></i>Paiement</span><span><i class="c-cyan"></i>Mes reçus</span>
+                            <span><i class="c-rose"></i>Présences</span><span><i class="c-marine"></i>Conduite</span>
+                        </div>
+                    </div>
+                    <div class="flottant f1">✓ 2e tranche enregistrée par l'école</div>
+                    <div class="flottant f2">🔔 Nouveau bulletin publié</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= LES DEUX ESPACES ================= -->
+        <section class="interieur espaces">
+            <a href="parents/" class="carte-espace">
+                <span class="ic c-bleu" data-i="utilisateurs"></span>
+                <div class="espace-texte">
+                    <small>ESPACE PARENTS</small>
+                    <h2>Je suis parent</h2>
+                    <p>Créez votre compte avec votre e-mail ou votre téléphone, ajoutez vos enfants et suivez leur scolarité.</p>
+                    <div class="puces"><span>Bulletins</span><span>Présences</span><span>Frais payés</span><span>Messages</span></div>
+                </div>
+                <span class="fleche" data-i="droite"></span>
+            </a>
+            <a href="ecole/" class="carte-espace">
+                <span class="ic c-violet" data-i="ecole"></span>
+                <div class="espace-texte">
+                    <small>ESPACE ÉCOLE</small>
+                    <h2>Je travaille à l'école</h2>
+                    <p>Préfet, directeur des études, enseignants et comptable : gérez élèves, notes, présences et bordereaux.</p>
+                    <div class="puces"><span>Saisie des notes</span><span>Publication</span><span>Bordereaux</span><span>Rapports</span></div>
+                </div>
+                <span class="fleche" data-i="droite"></span>
+            </a>
+        </section>
+
+        <!-- ================= FONCTIONNALITÉS (comme les tuiles de l'application) ================= -->
+        <section class="interieur bloc">
+            <h2 class="titre-bloc">Tout le suivi scolaire, au même endroit</h2>
+            <p class="sous-bloc">Les mêmes boutons que dans l'application des parents.</p>
+            <div class="tuiles">
+                <div class="tuile"><span class="ic c-bleu" data-i="bulletin"></span><div><b>Bulletin</b><small>1re P à Ex. 2, totaux, PDF avec QR code</small></div></div>
+                <div class="tuile"><span class="ic c-violet" data-i="barres"></span><div><b>Moyenne</b><small>Place dans la classe et évolution</small></div></div>
+                <div class="tuile"><span class="ic c-vert" data-i="carte"></span><div><b>Paiement</b><small>Tranches payées, reste à payer</small></div></div>
+                <div class="tuile"><span class="ic c-rose" data-i="horloge"></span><div><b>Présences</b><small>Absence signalée le jour même</small></div></div>
+                <div class="tuile"><span class="ic c-marine" data-i="bouclier"></span><div><b>Conduite</b><small>Appréciations et remarques</small></div></div>
+                <div class="tuile"><span class="ic c-cyan" data-i="message"></span><div><b>Communiquer</b><small>Titulaire, direction, comptabilité</small></div></div>
+                <div class="tuile"><span class="ic c-orange" data-i="megaphone"></span><div><b>Annonces</b><small>Réunions, congés, examens</small></div></div>
+                <div class="tuile"><span class="ic c-jaune" data-i="calendrier"></span><div><b>Calendrier</b><small>Dates clés et échéances</small></div></div>
+            </div>
+        </section>
+
+        <!-- ================= PAIEMENT À LA BANQUE ================= -->
+        <section class="interieur bloc">
+            <div class="carte paiement">
+                <div class="paiement-texte">
+                    <span class="badge badge-bleu">Frais scolaires</span>
+                    <h2>Payé à la banque, visible dans l'application</h2>
+                    <p>Pas besoin de garder les papiers : dès que l'école enregistre le bordereau, le paiement et son reçu apparaissent chez les parents.</p>
+                </div>
+                <ol class="etapes">
+                    <li><span class="num">1</span><span class="ic c-bleu" data-i="portefeuille"></span><b>Versement à la banque</b><small>Le parent verse le montant sur le compte de l'école.</small></li>
+                    <li><span class="num">2</span><span class="ic c-violet" data-i="recu"></span><b>Bordereau à l'école</b><small>L'élève remet le bordereau à la comptabilité, qui l'enregistre.</small></li>
+                    <li><span class="num">3</span><span class="ic c-vert" data-i="cocheRond"></span><b>Visible dans l'app</b><small>Le parent voit « Frais payés » et reçoit son reçu PDF.</small></li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <div class="interieur">
+            <span><img src="commun/img/logo.svg" alt=""> MwanaSchool · Parents informés, école mieux gérée.</span>
+            <span><a href="parents/">Espace Parents</a> · <a href="ecole/">Espace École</a></span>
+        </div>
+    </footer>
+
+    <script src="commun/js/outils.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

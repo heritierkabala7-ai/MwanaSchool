@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MwanaSchool — Tableau de bord de l'école</title>
+    <link rel="icon" href="../../commun/img/logo.svg">
+    <link rel="stylesheet" href="../../commun/css/base.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ================= MENU DE GAUCHE ================= -->
+    <aside class="barre-laterale" id="barre-laterale">
+        <div class="logo">
+            <img src="../../commun/img/logo.svg" alt="">
+            <div>
+                <b>MwanaSchool</b>
+                <small id="nom-ecole">École</small>
+            </div>
+        </div>
+        <nav id="menu"></nav>
+        <div class="carte-aide">
+            <b>Besoin d'aide ?</b>
+            <p>Guide d'utilisation et assistance MwanaSchool.</p>
+            <a href="mailto:support@mwanaschool.cd">support@mwanaschool.cd</a>
+        </div>
+    </aside>
+    <div class="voile" id="voile"></div>
+
+    <!-- ================= ZONE PRINCIPALE ================= -->
+    <div class="principal">
+        <header class="barre-haut">
+            <button class="btn btn-secondaire btn-icone hamburger" id="hamburger" aria-label="Menu"></button>
+            <div class="titre-page">
+                <h1 id="titre-page">Tableau de bord</h1>
+                <small id="sous-titre-page"></small>
+            </div>
+            <div class="recherche" id="zone-recherche">
+                <span data-i="recherche"></span>
+                <input id="recherche" placeholder="Rechercher un élève, un matricule…" autocomplete="off">
+                <div class="resultats cache" id="resultats"></div>
+            </div>
+            <div class="actions-haut">
+                <button class="btn btn-secondaire btn-icone cloche" id="cloche" aria-label="Notifications"><span class="compteur cache" id="compteur"></span></button>
+                <div class="panneau-notifs cache" id="panneau-notifs"></div>
+                <button class="utilisateur" id="utilisateur"></button>
+                <div class="menu-utilisateur cache" id="menu-utilisateur"></div>
+            </div>
+        </header>
+
+        <main class="page" id="page"></main>
+    </div>
+
+    <script src="../../commun/js/donnees-demo.js"></script>
+    <script src="../../commun/js/api.js"></script>
+    <script src="../../commun/js/outils.js"></script>
+    <script src="../../commun/js/graphiques.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
